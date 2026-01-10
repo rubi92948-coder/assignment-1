@@ -91,6 +91,7 @@ body{
 
 .btn:hover{
     background-color: #016f2a;
+    transform: translateY(-2px);
 }
 
 .hero {
@@ -184,6 +185,7 @@ body{
 
 .btn .primary:hover{
     background: #27ae60;
+    transform: translateY(-2px);
 }
 
 .btn .secondary{
@@ -193,6 +195,7 @@ body{
 
 .btn .secondary:hover{
     background: rgba(255,255,255,0.1);
+    transform: translateY(-2px);
 }
 
 @media (max-width: 768px;) {
@@ -272,35 +275,46 @@ body{
     border-radius: 12px;
 }
 
+
 .resume{
     width: 100%;
     max-width: 1360px;
     display: flex;
     margin: 120px auto;
     gap: 60px;
-    align-items: flex-start;
+    align-items: center;
     justify-content: space-between;
     flex-wrap: nowrap;    
 }
+
+
 .resume-container {
     margin:  0;
     flex: 0 0 50%;
 }
+
+
 .resume-container .socile{
     font-size: 20px;
     margin-bottom: 16px;
     color: #469165;
 }
+
+
 .resume-container h2{
     font-size: 50px;
     margin-bottom: 16px;
 }
+
+
 .resume-container .paragraph-text{
     margin-bottom: 16px;
     line-height: 28px;
     color: #757575;
     align-items: center;
 }
+
+
 .paragraph .paragraph-item{
     display: flex;
     font-size: 18px;
@@ -310,9 +324,12 @@ body{
     margin: 12px 0; 
 }
 
+
 .last {
   margin-bottom: 120px;
 }
+
+
 .last-box {
     width: 70%;
     max-width: 1360px;
@@ -323,11 +340,14 @@ body{
     margin: 0 auto;
    box-shadow: 0 6px 50px 0 rgba(112, 33, 33, 0.3);
 }
+
+
 .last-box h1 {
     font-size: 40px;
     font-weight: 700;
     margin-bottom: 18px;
 }
+
 
 .last-subtitle {
     font-size: 16px;
@@ -335,6 +355,8 @@ body{
     line-height: 24px;
     margin-bottom: 35px;
 }
+
+
 .note {
     margin-top: 20px;
     font-size: 16px;
@@ -348,4 +370,62 @@ body{
   height: 52px;
   line-height: 40px;
   width: 184px;
+}
+.btn-btn:hover{
+    background-color: #016f2a;
+    transform: translateY(-2px);
+}
+
+
+.footer{
+  background-color:#031B31;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+
+.footer-container{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 120px ;
+}
+
+
+.footer-container .footer-img{
+   margin-bottom: 12px; 
+   width: 139px;
+   height: 60px;
+
+}
+
+
+.footer-socile-icons{
+  color: white;
+  font-size: 20px;
+  margin-right: 120px;
+}
+
+.footer-socile-icons .footer-text{
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.footer-socile-icons .footer-icons a{
+  color: white;
+  font-size: 16px;
+  margin-right: 20px;
+}
+
+.footer-bottom{
+  color: white;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 20px;
+  
+}
+
+.hr{
+  width: 100%;
+  margin: 50px auto 0; 
+  opacity: 0.3;
 }
