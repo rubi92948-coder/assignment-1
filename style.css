@@ -310,3 +310,42 @@ body{
     margin: 12px 0; 
 }
 
+.last {
+  margin-bottom: 120px;
+}
+.last-box {
+    width: 70%;
+    max-width: 1360px;
+    background: #faf9f6;
+    padding: 70px 40px;
+    text-align: center;
+    border-radius: 14px;
+    margin: 0 auto;
+   box-shadow: 0 6px 50px 0 rgba(112, 33, 33, 0.3);
+}
+.last-box h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.last-subtitle {
+    font-size: 16px;
+    color: #777;
+    line-height: 24px;
+    margin-bottom: 35px;
+}
+.note {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #777;
+    line-height: 20px;
+}
+
+.btn-btn{
+  background-color: #2b6e47;
+  color: #faf9f6;
+  height: 52px;
+  line-height: 40px;
+  width: 184px;
+}
