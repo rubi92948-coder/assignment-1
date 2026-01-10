@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "segoe UI" , Arial, sans-serif;
+    font-family: "Inter" , Arial, sans-serif;
 }
 
 body{
@@ -91,4 +91,128 @@ body{
 
 .btn:hover{
     background-color: #016f2a;
+}
+
+.hero {
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 90px;
+    justify-content: center;
+}
+  
+.hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    z-index: -2;  
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.08);
+    z-index: -1;
+}
+
+.hero-content{
+    max-width: 900px;
+    padding: 0 20px;
+    color: #FFFFFF;
+    text-align: center;
+    z-index: 2;
+    
+}
+
+.badge{
+    display: inline-block;
+    padding: 6px 14px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.03);
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.hero h1{
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+   
+.hero h1 span{
+    color: #2ecc71;
+}
+
+.hero p{
+    max-width: 720px;
+    margin: 0 auto 36px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #d6d6d6;
+}
+.hero-buttons{
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.btn{
+    padding: 14px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+
+}
+.btn .primary{
+    background: #2ecc71;
+    color: #000;
+}
+
+.btn .primary:hover{
+    background: #27ae60;
+}
+
+.btn .secondary{
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.btn .secondary:hover{
+    background: rgba(255,255,255,0.1);
+}
+
+@media (max-width: 768px;) {
+    .hero h1{
+        font-size: 36px;
+    }
+    .hero p{
+        font-size: 15px;
+    }
+    .hero-buttons{
+        flex-direction: column;
+    }
+}
+
+.hero .socile{
+    font-size: 25px;
+    color: #469165;
+    background-color: #FFFFFF;
+    padding: 5px 20px;
+    width: fit-content;
+    margin: 0 auto 20px;
+    border-radius: 50px;
 }
